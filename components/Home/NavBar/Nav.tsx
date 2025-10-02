@@ -50,7 +50,7 @@ return ()=>{
   <p className="flex items-center gap-2 text-md">
     Call Us Now:
     <PiPhoneCallLight className="w-5 h-5 text-white" />
-    +050 148 7330
+    +971 501487330
   </p>
 </div>
       {/* <div className={`fixed ${navBg ? "bg-white" : " " } top-0 z-[100] w-full h-[10vh] bg-white shadow-md transition-all duration-200`}> */}

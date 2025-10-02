@@ -21,6 +21,8 @@ const Hero = () => {
   }, [])
 
   return (
+
+  
     <div className="w-full pt-[4vh] md:pt-[12vh] h-[80vh] sm:h-[85vh] bg-[#0f0715] overflow-hidden relative">
       {slides.map((src, i) => (
         <Image

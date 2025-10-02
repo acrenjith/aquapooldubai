@@ -17,7 +17,7 @@ const Footer: React.FC = () => {
               <span className="text-xl md:text-2xl font-bold font-montserrat">AQUA POOLS</span>
             </div>
             <p className="text-gray-300 text-sm">
-              Dubai&apos;s leading swimming pool construction company, creating stunning aquatic paradises across the UAE for over 12 years.
+              Dubai&apos;s leading swimming pool construction company, creating stunning aquatic paradises across the UAE for over 24 years.
             </p>
             <div className="flex gap-4">
               <FaFacebook className="w-5 h-5 text-gray-400 hover:text-[#38bdf8] cursor-pointer transition-colors" />
@@ -56,9 +56,9 @@ const Footer: React.FC = () => {
             <div className="space-y-3 text-gray-300">
               <div className="flex items-center gap-2">
                 <PiPhoneCallLight className="w-4 h-4 text-[#38bdf8]" />
-                <p>+050 148 7330</p>
+                <p>+971-501487330</p>
               </div>
-              <p>info@aquapools.ae</p>
+              <p>nair_sudheesh@yahoo.com</p>
               <p>P.O Box :215092<br />Dubai, UAE</p>
             </div>
           </div>

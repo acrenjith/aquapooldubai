@@ -30,11 +30,11 @@ const ContactPage = () => {
                 <div className="space-y-2">
                   <p className="text-gray-700">
                     <span className="font-medium">Mobile:</span> 
-                    <a href="tel:+971501487330" className="text-[#38bdf8] hover:text-[#0ea5e9] ml-2">050-1487330</a>
+                    <a href="tel:+971501487330" className="text-[#38bdf8] hover:text-[#0ea5e9] ml-2">+971-501487330</a>
                   </p>
                   <p className="text-gray-700">
                     <span className="font-medium">Phone:</span> 
-                    <a href="tel:+97142975494" className="text-[#38bdf8] hover:text-[#0ea5e9] ml-2">04-2975494</a>
+                    <a href="tel:+971501487330" className="text-[#38bdf8] hover:text-[#0ea5e9] ml-2">+971-501487330</a>
                   </p>
                 </div>
               </div>
@@ -49,7 +49,7 @@ const ContactPage = () => {
               <div className="bg-white rounded-xl border border-slate-200 p-6 shadow-sm">
                 <h3 className="text-lg font-semibold text-[#11284B] mb-4">Website</h3>
                 <p className="text-gray-700">
-                  <a href="https://www.aquapools.ae" target="_blank" rel="noopener noreferrer" className="text-[#38bdf8] hover:text-[#0ea5e9]">www.aquapools.ae</a>
+                  <a href="https://www.aquamagic.ae" target="_blank" rel="noopener noreferrer" className="text-[#38bdf8] hover:text-[#0ea5e9]">www.aquamagic.ae</a>
                 </p>
               </div>
             </div>

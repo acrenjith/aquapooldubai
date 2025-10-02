@@ -4,6 +4,7 @@ import "./globals.css";
 import ResponsiveNav from "@/components/Home/NavBar/ResponsiveNav";
 import Footer from "@/components/Footer/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
+import PhoneButton from "@/components/PhoneButton";
 const font = Roboto({
   subsets: ["latin"],
   weight: ["100","300","400","500","700","900"],
@@ -71,6 +72,7 @@ export default function RootLayout({
 
         {/* Floating WhatsApp button */}
         <WhatsAppButton />
+        <PhoneButton />
       </body>
     </html>
   );

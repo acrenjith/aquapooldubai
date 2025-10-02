@@ -22,6 +22,7 @@ const MobileNav = ({closeNav,showNav}:Props) => {
       key={navlink.id}
       href={navlink.url}
       className="text-[20px] ml-12 border-b-[1.5px] pb-1 w-fit border-white sm:text-[30px] font-medium sm:text-lg hover:text-yellow-300"
+       onClick={closeNav} 
     >
       {navlink.label}
     </Link>
